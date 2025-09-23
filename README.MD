@@ -81,7 +81,7 @@ Your web browser should automatically open with the chat interface. The `data/` 
 
 The application interface is divided into two main tabs, each serving a different purpose.
 
-### \#\# Chat with Knowledge Base (RAG Mode)
+### Chat with Knowledge Base (RAG Mode)
 
 This is the default mode for querying all the documents you have processed.
 
@@ -89,7 +89,7 @@ This is the default mode for querying all the documents you have processed.
 2.  **Process:** Upload one or more PDFs and click the **"Process and Add to DB"** button. The app will vectorize these documents and save them permanently in the `chroma_db` folder.
 3.  **Chat:** Ask questions in the chat input at the bottom. The AI will retrieve relevant information from any of the documents in the knowledge base to form an answer.
 
-### \#\# Chat with a Single PDF (In-Memory QA Mode)
+### Chat with a Single PDF (In-Memory QA Mode)
 
 Use this mode for a focused, temporary conversation about one specific document.
 
