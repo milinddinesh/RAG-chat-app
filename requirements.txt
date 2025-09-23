@@ -1,0 +1,9 @@
+# requirements.txt
+
+langchain
+langchain-community
+ollama
+chromadb
+pypdf
+sentence-transformers
+streamlit
